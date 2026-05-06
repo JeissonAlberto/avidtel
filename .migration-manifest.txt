@@ -1,0 +1,1 @@
+rsync -avz --progress -e ssh /mnt/backup-externo/vzdump-* root@NEW_SERVER:/mnt/backups/
